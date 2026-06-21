@@ -43,6 +43,12 @@ If you're coming from Flask, the DI system and Pydantic integration are the bigg
 
 ---
 
+## Difficulty Key
+
+🟢 Easy — should know cold  ·  🟡 Medium — needs practice  ·  🔴 Hard — senior-level
+
+---
+
 ## Fundamentals
 
 Request lifecycle, async basics, and OpenAPI generation — understand why FastAPI builds docs automatically and what drives that.
@@ -572,12 +578,6 @@ Uvicorn vs Gunicorn, middleware, and background tasks — the production concern
 - 🔴 [What is a common memory leak pattern with FastAPI background tasks?](https://interview-prep.coderboi.com/fastapi/deployment/background-tasks#q-background-task-memory-leak)
 
 [Full answers with code examples →](https://interview-prep.coderboi.com/fastapi/deployment/background-tasks)
-
----
-
-## Difficulty Key
-
-🟢 Easy — should know cold  ·  🟡 Medium — needs practice  ·  🔴 Hard — senior-level
 
 ---
 
