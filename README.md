@@ -45,7 +45,7 @@ If you're coming from Flask, the DI system and Pydantic integration are the bigg
 
 ## Difficulty Key
 
-🟢 Easy — should know cold  ·  🟡 Medium — needs practice  ·  🔴 Hard — senior-level
+🟢 Easy — expected in every interview  ·  🟡 Medium — needs practice  ·  🔴 Hard — senior-level
 
 ---
 
