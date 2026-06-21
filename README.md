@@ -4,7 +4,8 @@ FastAPI interview questions on dependency injection, Pydantic, async patterns, s
 
 344 questions · 28 subtopics
 
-Full answers and code examples: [interview-prep.coderboi.com/fastapi](https://interview-prep.coderboi.com/fastapi)
+Full answers and code examples: [interview-prep.coderboi.com/fastapi](https://interview-prep.coderboi.com/fastapi)  
+Structured study roadmap: [interview-prep.coderboi.com/roadmap/fastapi](https://interview-prep.coderboi.com/roadmap/fastapi)
 
 ---
 
